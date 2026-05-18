@@ -12,4 +12,5 @@ An AI-powered tourism platform combining:
 - personalized travel experiences
 
 🔗 Hackathon project:
-https://github.com/SEM-OWNER/REPO
+https://github.com/gonzalonao/malagaHelper
+
